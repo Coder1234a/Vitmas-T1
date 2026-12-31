@@ -1,0 +1,5 @@
+Prey      min 7.06  max 79.80
+Predators min 8.63  max 54.89
+Cycle length 17.73
+RK4 drift   8.43e-12
+Euler drift 3.25e-02

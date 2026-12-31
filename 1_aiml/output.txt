@@ -1,0 +1,14 @@
+Learning rates on scaled data:
+  lr=1.1: diverged at step 29
+Unscaled data:
+  lr=0.1: diverged at step 1
+  scaled lr=0.001: loss 1.605e+05 -> 4.856e+04 in 300 steps
+  scaled lr=0.1: loss 1.605e+05 -> 391.9 in 300 steps
+  scaled lr=1.1: loss 1.605e+05 -> 1.055e+12 in 30 steps
+  unscaled lr=0.1: loss 1.605e+05 -> 1.928e+12 in 2 steps
+  unscaled lr=5e-05: loss 1.605e+05 -> 604.3 in 300 steps
+Test: MSE=392.41  RMSE=19.81  MAE=16.55  R2=0.9843
+Mine    w, b = [152.3073 -21.8631] 368.7084
+sklearn w, b = [152.3073 -21.8631] 368.7084
+L2=0.1  w, b = [138.5326 -20.8059] 368.7084 | MSE=507.03  RMSE=22.52  MAE=17.07  R2=0.9797
+Ridge   w, b = [138.5326 -20.8059] 368.7084

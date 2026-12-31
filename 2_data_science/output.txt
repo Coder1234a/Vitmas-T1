@@ -1,0 +1,37 @@
+Rows 2509 -> 1980 with known survival; died 1144, censored 836
+
+Missing values filled:
+  Age at Diagnosis: 0 (median 61.8)
+  Tumor Size: 25 (median 23.0)
+  Lymph nodes examined positive: 76 (median 0.0)
+  Neoplasm Histologic Grade: 87 (median 3.0)
+  ER Status: 0 (most common: Positive)
+  HER2 Status: 1 (most common: Negative)
+  Chemotherapy: 1 (most common: No)
+  Hormone Therapy: 1 (most common: Yes)
+
+Kaplan-Meier:
+  Overall All patients: median survival 156.3 months
+  ER Status Negative: median survival 130.9 months
+  ER Status Positive: median survival 161.1 months
+  ER Status log-rank p = 0.035
+  Tumor Stage 0.0: skipped, only 12 patients
+  Tumor Stage 1.0: median survival 227.8 months
+  Tumor Stage 2.0: median survival 140.6 months
+  Tumor Stage 3.0: median survival 64.9 months
+  Tumor Stage 4.0: skipped, only 10 patients
+  Tumor Stage log-rank p = 1.4e-23
+
+Cox hazard ratios (above 1 = more risk):
+                                 HR   low  high        p
+covariate                                               
+ER Status = Positive          0.879 0.737  1.05     0.15
+Hormone Therapy = YES         0.979 0.856  1.12    0.759
+Tumor Size                     1.01  1.01  1.01 3.03e-09
+Age at Diagnosis               1.04  1.04  1.05 2.36e-48
+Lymph nodes examined positive  1.05  1.04  1.06 4.93e-18
+Neoplasm Histologic Grade      1.14  1.03  1.27  0.00913
+HER2 Status = Positive         1.41  1.18  1.68 0.000187
+Chemotherapy = YES             1.53  1.26  1.86 1.39e-05
+Concordance 0.664
+Effect changes over time (p < 0.05): Age at Diagnosis, ER Status = Positive, Hormone Therapy = YES, Neoplasm Histologic Grade
